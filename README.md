@@ -12,7 +12,7 @@
 [![Android](https://img.shields.io/badge/Android-API%2026%2B%20(8.0--15)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 [![Release](https://img.shields.io/badge/Release-v1.1.0-blue?style=for-the-badge&logo=github)](https://github.com/AbuZar-Ansarii/Jarvis/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local--First-00E5FF?style=for-the-badge&logo=shield&logoColor=black)](https://ollama.com)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local--First-E60033?style=for-the-badge&logo=shield&logoColor=black)](https://ollama.com)
 [![Hermes](https://img.shields.io/badge/Hermes-Self--Evolving%20Engine-BA68C8?style=for-the-badge&logo=openai&logoColor=white)](https://nousresearch.com)
 [![UI](https://img.shields.io/badge/Design-Liquid%20Glass%20HUD-6366F1?style=for-the-badge&logo=material-design&logoColor=white)](https://flutter.dev)
 [![TTS](https://img.shields.io/badge/Audio-Microsoft%20Studio%20Neural-FFB300?style=for-the-badge&logo=microsoftexcel&logoColor=black)](https://azure.microsoft.com)
@@ -50,13 +50,13 @@ Release **v1.1.0** introduces **The Autonomous Triad** upgrade:
 
 2. 🎙️ **Always-On Hands-Free Continuous Listening**:
    - **Live HUD Receptor Toggle**: Directly switch between Always-On continuous listening and Standby mode right from the HUD action dock with a glowing status ring.
-   - **Ambient Noise Filtering**: Uses acoustic RMS silence boundary detection and low-power passive listening for wake words (`"Hey Jarvis"`, `"Jarvis"`, `"Hello Jarvis"`).
+   - **Ambient Noise Filtering**: Uses acoustic RMS silence boundary detection and low-power passive listening for wake words (`"hey teto"`, `"teto"`, `"Hello Jarvis"`).
    - **Conversational Continuation Window**: Automatically keeps audio receptors open for 7.5 seconds after speaking for frictionless follow-up queries without repeating the wake word.
    - **Full Voice Control**: Hands-free voice toggles anytime with *"Always on"*, *"Hands free"*, or *"Turn off always on"*.
 
 3. 🧬 **Hermes Self-Evolution Engine**:
    - **Tri-Partite Context Architecture**: Synthesizes and maintains `SOUL.md` (Constitution & Identity), `USER.md` (Operator Habits & Facts), and `AGENT.md` (Protocols & Tool Capabilities).
-   - **Voice-Triggered Evolution**: Say *"Hey Jarvis, self evolve"*, *"Evolve context"*, or *"Update your memory"* to immediately synthesize new user facts and active device workflows.
+   - **Voice-Triggered Evolution**: Say *"hey teto, self evolve"*, *"Evolve context"*, or *"Update your memory"* to immediately synthesize new user facts and active device workflows.
    - **Live Memory-to-Soul Hook**: Automatically synchronizes whenever new facts or preferences are extracted from conversations.
    - **HUD One-Tap Action**: One-tap "SELF EVOLVE" pod in the 3D Hologram HUD with immediate vocal status briefing.
 
@@ -78,7 +78,7 @@ flowchart TD
         AiService["AiService & Intent Router"]
         TaskExecutor["TaskExecutor\n(Observe-Think-Act Engine)"]
         Hermes["Hermes Evolution Service\n(SOUL.md | USER.md | AGENT.md)"]
-        VoiceEngine["VoiceService & Edge Neural TTS\n(en-GB-RyanNeural Studio Voice)"]
+        VoiceEngine["VoiceService & Edge Neural TTS\n(es-ES-ElviraNeural Studio Voice)"]
     end
 
     subgraph PlatformBridge ["Native Android Bridge (Kotlin Platform Channels)"]
@@ -137,7 +137,7 @@ Both HUD modes continuously monitor acoustic volume and processing phases, smoot
 
 | State | Color Code | Visual Aura | System Meaning |
 |---|---|---|---|
-| **Standby / Idle** | `#00E5FF` | Electric Arc Cyan | Standing by, awaiting wake word or prompt |
+| **Standby / Idle** | `#E60033` | Electric Arc Cyan | Standing by, awaiting wake word or prompt |
 | **Active Listening** | `#00E676` | Emerald Neon Green | Continuous microphone stream active; reactive sound waves |
 | **Computing / Thinking** | `#BA68C8` | Quantum Violet Purple | LLM inference in progress; neural cognition cycle |
 | **Speaking / Vocalizing** | `#FFB300` | Radiant Solar Gold | Ultra-realistic neural speech synthesis active |
@@ -163,7 +163,7 @@ Both HUD modes continuously monitor acoustic volume and processing phases, smoot
 ```
 
 ### 1. ⚡ J.A.R.V.I.S. Mode (Hands-Free Voice & Cyber HUD)
-- **Wake Word Listening**: Responds instantly to *"Hey Jarvis"*, *"Jarvis"*, *"Hello Jarvis"*, or *"OK Jarvis"*.
+- **Wake Word Listening**: Responds instantly to *"hey teto"*, *"teto"*, *"Hello Jarvis"*, or *"OK Jarvis"*.
 - **Continuous Desk Assistant**: Keep your phone on your desk or wireless dock; issue commands fluidly without pressing a button.
 - **Acoustic Focus Protection**: Intelligently suspends voice recognition when playing music or videos, preventing media audio from interrupting itself.
 
@@ -333,7 +333,7 @@ J.A.R.V.I.S. bypasses standard robotic Android TTS engines by integrating **Micr
 - **Zero API Keys Required**: Streams high-fidelity MP3 neural audio directly without requiring an Azure subscription.
 - **Intelligent Local Caching**: MD5-hashes spoken responses to disk; recurring phrases speak instantaneously with zero bandwidth usage.
 - **Voice Preset Catalog**:
-  - **`en-GB-RyanNeural`** *(Default)*: Authentic Paul Bettany British JARVIS style — warm, articulate, and poised.
+  - **`es-ES-ElviraNeural`** *(Default)*: Authentic Paul Bettany British JARVIS style — warm, articulate, and poised.
   - **`en-IE-EmilyNeural`**: Authentic F.R.I.D.A.Y. — charming, crisp Irish female cadence.
   - **`en-GB-ThomasNeural`**: Natural UK conversational tone.
   - **`en-US-GuyNeural`**: Polished, authoritative US broadcaster tone.

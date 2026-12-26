@@ -65,7 +65,7 @@ class _BrainDumpDialogState extends State<BrainDumpDialog> {
 
   @override
   Widget build(BuildContext context) {
-    const cyan = Color(0xFF00E5FF);
+    const cyan = Color(0xFFE60033);
 
     return BackdropFilter(
       filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
@@ -253,7 +253,7 @@ class _BrainDumpDialogState extends State<BrainDumpDialog> {
                     child: tasks.isEmpty
                         ? Center(
                             child: Text(
-                              'No active decoupled tasks.\nEnter multiple compound tasks above or say\n"Hey Jarvis, brain dump..."',
+                              'No active decoupled tasks.\nEnter multiple compound tasks above or say\n"hey teto, brain dump..."',
                               textAlign: TextAlign.center,
                               style: TextStyle(
                                 color: Colors.white.withValues(alpha: 0.3),

@@ -220,14 +220,14 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         elevation: 0,
         scrolledUnderElevation: 0,
         iconTheme:
-            isJarvis ? const IconThemeData(color: Color(0xFF00E5FF)) : null,
+            isJarvis ? const IconThemeData(color: Color(0xFFE60033)) : null,
         title: Row(
           children: [
             Text(
               isJarvis ? 'JARVIS' : 'PrivateAgent',
               style: isJarvis
                   ? const TextStyle(
-                      color: Color(0xFF00E5FF),
+                      color: Color(0xFFE60033),
                       fontWeight: FontWeight.w900,
                       letterSpacing: 2.8,
                       fontFamily: 'monospace',
@@ -249,13 +249,13 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
             onPressed: _toggleOverlay,
             icon: Icon(
               _overlayActive ? Icons.bubble_chart : Icons.bubble_chart_outlined,
-              color: isJarvis ? const Color(0xFF00E5FF) : null,
+              color: isJarvis ? const Color(0xFFE60033) : null,
             ),
           ),
           IconButton(
             tooltip: 'Settings',
             icon: Icon(Icons.settings_outlined,
-                color: isJarvis ? const Color(0xFF00E5FF) : null),
+                color: isJarvis ? const Color(0xFFE60033) : null),
             onPressed: () => Navigator.of(
               context,
             ).push(MaterialPageRoute(builder: (_) => const SettingsScreen())),
@@ -413,7 +413,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
               },
             ),
             ListTile(
-              leading: const Icon(Icons.alt_route_rounded, color: Color(0xFF00E5FF)),
+              leading: const Icon(Icons.alt_route_rounded, color: Color(0xFFE60033)),
               title: const Text('Multi-Task Decoupler', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
               subtitle: const Text(
                 'Chaotic Brain Dump parallel engine',

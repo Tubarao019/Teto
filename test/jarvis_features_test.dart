@@ -363,9 +363,9 @@ void main() {
     });
 
     test('Accurately detects Jarvis wake phrases and extracts user commands', () {
-      // User says: "Hey Jarvis what are today to new headlines"
+      // User says: "hey teto what are today to new headlines"
       expect(
-        JarvisService.extractWakeCommand('Hey Jarvis, what are today to new headlines'),
+        JarvisService.extractWakeCommand('hey teto, what are today to new headlines'),
         'what are today to new headlines',
       );
       expect(
@@ -383,7 +383,7 @@ void main() {
     });
 
     test('Recognizes stand-alone wake greetings', () {
-      expect(JarvisService.extractWakeCommand('Hey Jarvis'), '');
+      expect(JarvisService.extractWakeCommand('hey teto'), '');
       expect(JarvisService.extractWakeCommand('Hey, Jarvis'), '');
       expect(JarvisService.extractWakeCommand('Jarvis!'), '');
       expect(JarvisService.extractWakeCommand('Hello Jarvis'), '');

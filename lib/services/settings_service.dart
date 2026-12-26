@@ -219,7 +219,7 @@ class SettingsService extends ChangeNotifier {
   // ------------------------------------------------------------------
 
   /// Visual HUD display style for JARVIS mode.
-  /// Options: [JarvisScreenStyle.arcReactor] ("Arc Reactor"), [JarvisScreenStyle.jarvis] ("Jarvis").
+  /// Options: [JarvisScreenStyle.arcReactor] ("Arc Reactor"), [JarvisScreenStyle.jarvis] ("teto").
   JarvisScreenStyle get jarvisScreenStyle {
     final raw = _prefs?.getString('jarvis_screen_style') ?? 'arcReactor';
     return JarvisScreenStyle.values.firstWhere(
@@ -248,9 +248,9 @@ class SettingsService extends ChangeNotifier {
   }
 
   /// Studio Neural Voice (Edge-TTS) for ultra-realistic human speech.
-  /// Defaults to en-GB-RyanNeural (Paul Bettany British JARVIS style).
+  /// Defaults to es-ES-ElviraNeural (Paul Bettany British JARVIS style).
   String get jarvisNeuralVoice =>
-      _prefs?.getString('jarvis_neural_voice') ?? 'en-GB-RyanNeural';
+      _prefs?.getString('jarvis_neural_voice') ?? 'es-ES-ElviraNeural';
   Future<void> setJarvisNeuralVoice(String value) async {
     await _prefs?.setString('jarvis_neural_voice', value);
     notifyListeners();

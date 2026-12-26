@@ -105,7 +105,7 @@ class VoiceService {
           await _tts.setSpeechRate(0.52);
           break;
         case 'stark':
-          await _tts.setLanguage('en-US');
+          await _tts.setLanguage('es-ES');
           await _tts.setPitch(0.95);
           await _tts.setSpeechRate(0.55);
           break;
@@ -115,7 +115,7 @@ class VoiceService {
           await _tts.setSpeechRate(0.48);
           break;
         case 'cortana':
-          await _tts.setLanguage('en-US');
+          await _tts.setLanguage('es-ES');
           await _tts.setPitch(1.10);
           await _tts.setSpeechRate(0.52);
           break;
@@ -179,7 +179,7 @@ class VoiceService {
       _ttsReady = true;
     } catch (_) {
       try {
-        await _tts.setLanguage('en-US');
+        await _tts.setLanguage('es-ES');
         _ttsReady = true;
       } catch (_) {
         _ttsReady = false;
